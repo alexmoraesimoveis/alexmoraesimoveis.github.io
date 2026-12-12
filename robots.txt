@@ -1,0 +1,6 @@
+User-agent: *
+Disallow: /comercial/
+Disallow: /*/p/
+Disallow: /*/k/
+
+Sitemap: https://alexmoraesimoveis.github.io/sitemap.xml
